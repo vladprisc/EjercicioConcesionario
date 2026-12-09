@@ -66,10 +66,10 @@ public class Automovil {
 		System.out.println("Introduce el precio de tu coche: ");
 		int precio = ScannerAutomovil.nextInt();
 		ScannerAutomovil.nextLine();
-		
 		this.marca = marca;
 		this.potencia = potencia;
 		this.precio = precio;
+		ScannerAutomovil.close();
 	}
 
 //ASIGNAR LOS DATOS OBTENIDOS POR TECLADO
@@ -87,8 +87,12 @@ public class Automovil {
 	
 //MENOR/MAYOR
 	
-//	public boolean esMenor(Automovil automovil) {
-//		if getAutomovilpotencia() 
-//	}
-
+	public boolean esMenor(Automovil automovil) {
+		if (getAutomovilpotencia > ) {
+			System.out.println("El primer automóvil tiene más caballos que el segundo.");
+		}
+		else {
+			System.out.println("El segundo automóvil tiene más caballos que el primero.");
+		}
+	}
 }

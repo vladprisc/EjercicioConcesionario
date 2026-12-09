@@ -19,9 +19,15 @@ public class Concesionario {
 		this.automoviles = automoviles;
 	}
 	
+	//BUCLE PARA PEDIR DATOS Y RELLENAR ARRAY
+
+	for (int i=0; i < Automovil.length; i++) {
+		automoviles[i] = new Automovil();
+		automoviles[i].leerAutomovil();
+	}
 	
-
-
+	
+	
 
 
 
