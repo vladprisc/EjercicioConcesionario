@@ -57,18 +57,34 @@ public class Automovil {
 		Scanner ScannerAutomovil = new Scanner(System.in);
 		System.out.println("Introduce la marca de tu coche: ");
 		String marca = ScannerAutomovil.nextLine();
-		ScannerAutomovil.nextLine();
-	
-		System.out.println("Introduce la potencia de tu coche: ");
-		int potencia = ScannerAutomovil.nextInt();
-		ScannerAutomovil.nextLine();	
+		int potencia=0;
+		int precio=0;
 		
-		System.out.println("Introduce el precio de tu coche: ");
-		int precio = ScannerAutomovil.nextInt();
+		while (this.potencia < 40) {
+		
+		System.out.println("Introduce la potencia de tu coche: ");
+		potencia = ScannerAutomovil.nextInt();
+		this.potencia = potencia;
 		ScannerAutomovil.nextLine();
+		if (potencia < 40) {
+			System.out.println("No has introducido un número válido.");
+			}
+		}
+		
+		while (this.precio < 1000) {
+			
+		System.out.println("Introduce el precio de tu coche: ");
+		precio = ScannerAutomovil.nextInt();
+		this.precio = precio;
+		ScannerAutomovil.nextLine();
+		if (precio < 1000) {
+			System.out.println("No has introducido un número válido.");
+			}
+		}
 		this.marca = marca;
 		this.potencia = potencia;
 		this.precio = precio;
+		
 		ScannerAutomovil.close();
 	}
 
@@ -78,7 +94,7 @@ public class Automovil {
 	
 //VISUALIZAR LOS DATOS DEL AUTOMÓVIL
 	
-	public void mostrar(String marca, int potencia, int precio) {
+	public void mostrar() {
 		System.out.println("DATOS DEL AUTOMÓVIL: ");
 		System.out.println("Marca: " + marca);
 		System.out.println("Potencia: " + potencia);
@@ -88,11 +104,18 @@ public class Automovil {
 //MENOR/MAYOR
 	
 	public boolean esMenor(Automovil automovil) {
-		if (getAutomovilpotencia > ) {
-			System.out.println("El primer automóvil tiene más caballos que el segundo.");
-		}
-		else {
-			System.out.println("El segundo automóvil tiene más caballos que el primero.");
-		}
+		if (this.potencia < automovil.potencia) {return true;}
+		else {return false;}
 	}
+	public boolean esMayor(Automovil automovil) {
+		if (this.potencia > automovil.potencia) {return true;}
+		else {return false;}
+	}
+	//public static void main(String[] args) {
+		//Automovil A1 = new Automovil("Seat", 60, 2000);
+		//Automovil A2 = new Automovil();
+		//A2.leerAutomovil();
+		//System.out.println("Automovil Usuario es mayor que Seat:" + A2.esMayor(A1));
+		//System.out.println("Automóvil Usuario es menor que Seat:" + A2.esMenor(A1));
+	//}
 }
