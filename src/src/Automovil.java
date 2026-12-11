@@ -53,8 +53,8 @@ public class Automovil {
 	
 //FUNCIONES SCANNER PARA PEDIR DATOS AL USUARIO
 	
-	public void leerAutomovil() {
-		Scanner ScannerAutomovil = new Scanner(System.in);
+	public void leerAutomovil(Scanner ScannerAutomovil) {
+
 		System.out.println("Introduce la marca de tu coche: ");
 		String marca = ScannerAutomovil.nextLine();
 		int potencia=0;
@@ -71,21 +71,20 @@ public class Automovil {
 			}
 		}
 		
-		while (this.precio < 1000) {
+		while (this.precio <= 0) {
 			
 		System.out.println("Introduce el precio de tu coche: ");
 		precio = ScannerAutomovil.nextInt();
 		this.precio = precio;
 		ScannerAutomovil.nextLine();
-		if (precio < 1000) {
-			System.out.println("No has introducido un número válido.");
+		if (precio < 0) {
+			System.out.println("El valor debe ser entero positivo.");
 			}
 		}
 		this.marca = marca;
 		this.potencia = potencia;
 		this.precio = precio;
 		
-		ScannerAutomovil.close();
 	}
 
 //ASIGNAR LOS DATOS OBTENIDOS POR TECLADO
